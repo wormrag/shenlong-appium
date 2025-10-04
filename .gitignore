@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Project artifacts
+reports/**
+logs/**
+dumps/**
+*.log
+*.png
+*.xml
+
+# IDE
+.vscode/
+.idea/
+
+# Sensitive data
+data/users.yaml
+

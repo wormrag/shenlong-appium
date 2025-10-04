@@ -1,0 +1,9 @@
+sandbox_accounts:
+  - phone: "13800000000"
+    code: "123456"
+    password: "yourPassword"
+
+# 说明：
+# 1) 复制为 data/users.yaml 并填写真实值；
+# 2) data/users.yaml 已被 .gitignore 忽略，请勿提交到仓库；
+
