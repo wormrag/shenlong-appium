@@ -132,11 +132,6 @@ pytest -v -m smoke
 pytest -v -k "login and not pay"
 ```
 
-### CI 建议
-1) 校验 Appium Server 连通 → 运行冒烟集合 → 产出报告/快照 → 归档制品。
-2) 逐步扩展到多设备矩阵与并行（`-n auto`），对不稳定链路（第三方支付）优先做“可达性验证”。
-3) 与客户端约定可测性：补充稳定的无障碍 `content-desc`，减少 XPath 与坐标点击的使用。
-
 ### 贡献与扩展
 - 新页面：在 `pages/` 新增文件，继承 `BasePage`，暴露业务意义清晰的方法（动作/断言）。
 - 新用例：在 `tests/` 新增 `test_xxx.py`，仅表达“测试意图”，具体交互放到 Page 层。
